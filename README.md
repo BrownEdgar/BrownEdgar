@@ -57,6 +57,9 @@
 ![Redis](https://img.shields.io/badge/Redis-0F172A?style=flat-square&logo=redis&logoColor=DC382D)
 ![RAG](https://img.shields.io/badge/RAG-0F172A?style=flat-square&logoColor=10B981)
 ![Claude API](https://img.shields.io/badge/Claude_%2F_LLM_APIs-0F172A?style=flat-square&logo=anthropic&logoColor=D97757)
+![LLM Agents](https://img.shields.io/badge/LLM_Agents-0F172A?style=flat-square&logoColor=7C3AED)
+![MCP](https://img.shields.io/badge/MCP-0F172A?style=flat-square&logoColor=22D3EE)
+![pgvector](https://img.shields.io/badge/pgvector-0F172A?style=flat-square&logo=postgresql&logoColor=4169E1)
 
 **Cloud & DevOps**
 
