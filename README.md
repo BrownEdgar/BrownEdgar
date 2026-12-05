@@ -8,7 +8,7 @@
     <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub">
   </a>
   <a href="https://www.linkedin.com/in/edgar-nikoghosjan">
-    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn">
+    <img src="./assets/linkedin-badge.svg" alt="LinkedIn">
   </a>
   <a href="https://portfolio-site.nikogosjanedgar.workers.dev">
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=react&logoColor=22D3EE" alt="Portfolio">
