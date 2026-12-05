@@ -5,13 +5,16 @@
 
 <p align="center">
   <a href="https://github.com/BrownEdgar">
-    <img src="https://img.shields.io/badge/GitHub-030712?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub">
   </a>
   <a href="https://www.linkedin.com/in/edgar-nikoghosjan">
-    <img src="https://img.shields.io/badge/LinkedIn-030712?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn">
+  </a>
+  <a href="https://portfolio-site.nikogosjanedgar.workers.dev">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=react&logoColor=22D3EE" alt="Portfolio">
   </a>
   <a href="mailto:nikogosjanedgar@gmail.com">
-    <img src="https://img.shields.io/badge/Email-030712?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email">
+    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email">
   </a>
 </p>
 
@@ -76,4 +79,4 @@ Shipped Sentigraph AI and Athletes411 (Next.js, React Native, Node.js, MongoDB);
 **Technical Lead / Full-Stack Developer** — AraratChess LLC · 2024–2025
 Led a remote team, split a monolith into microservices, introduced Feature-Sliced Design, and managed AWS-based production infrastructure.
 
-*Full work history → [LinkedIn](https://www.linkedin.com/in/edgar-nikoghosjan)*
+*Full work history → [LinkedIn](https://www.linkedin.com/in/edgar-nikoghosjan) · Selected projects → [Portfolio](https://portfolio-site.nikogosjanedgar.workers.dev)*
